@@ -6,23 +6,23 @@ class Tmpmail < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/qorvyx/tmpmail/releases/download/v0.3.7/tmpmail-0.3.7-aarch64-apple-darwin.tar.gz"
-      sha256 "ed7f9bec9d59819c868a30feaf0dd4562d518d12c416b4c3f857585d72070187"
+      url "https://github.com/qorvyx/tmpmail/releases/download/v0.3.8/tmpmail-0.3.8-aarch64-apple-darwin.tar.gz"
+      sha256 "2db1a05fafb6ff5605d2f6976474e5127dabeac85d08acc54af474d825ff443f"
     end
     on_intel do
-      url "https://github.com/qorvyx/tmpmail/releases/download/v0.3.7/tmpmail-0.3.7-x86_64-apple-darwin.tar.gz"
-      sha256 "ed254f0823a2ec406b9c98498adabf341e12cdb2d3116d86d730a7a9876732ae"
+      url "https://github.com/qorvyx/tmpmail/releases/download/v0.3.8/tmpmail-0.3.8-x86_64-apple-darwin.tar.gz"
+      sha256 "9584baf8e7ada6ce99f3aa445e642d7191e6ac33f52f336b8703b856bcf8b1ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/qorvyx/tmpmail/releases/download/v0.3.7/tmpmail-0.3.7-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b90ab084b2f56fc1ac2273c1dc46c427f5be5868ff61d1c875bd473ac5a5d1ed"
+      url "https://github.com/qorvyx/tmpmail/releases/download/v0.3.8/tmpmail-0.3.8-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5f5118b98f9c32157b47070b87e406f6facefe4c4a03334e5ce371aa579fc303"
     end
     on_intel do
-      url "https://github.com/qorvyx/tmpmail/releases/download/v0.3.7/tmpmail-0.3.7-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d3dcde25b874bb8358a8b72f7aa020bc7150df8473a85bdab95cd4f8f2a7ca16"
+      url "https://github.com/qorvyx/tmpmail/releases/download/v0.3.8/tmpmail-0.3.8-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1ecb0bb1dd88296708d600f237da2c2c23da0f863e8c3bd49ae54db7683de4aa"
     end
   end
 
